@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0540-single-element-in-a-sorted-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0594-longest-harmonious-subsequence) |
 | [0877-stone-game](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0877-stone-game) |
@@ -468,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -552,4 +554,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
