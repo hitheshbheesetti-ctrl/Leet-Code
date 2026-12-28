@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0344-reverse-string) |
+| [0402-remove-k-digits](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0678-valid-parenthesis-string) |
 | [0771-jewels-and-stones](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0771-jewels-and-stones) |
@@ -294,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0135-candy) |
+| [0402-remove-k-digits](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0455-assign-cookies) |
@@ -473,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0232-implement-queue-using-stacks) |
+| [0402-remove-k-digits](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0678-valid-parenthesis-string) |
@@ -561,6 +564,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/hitheshbheesetti-ctrl/Leet-Code/tree/master/0907-sum-of-subarray-minimums) |
